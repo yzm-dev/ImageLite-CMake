@@ -16,5 +16,5 @@ add_ImageLite_module_func(ImageLite_filters STATIC
 
 # 链接库，filters库依赖core库
 target_link_libraries(ImageLite_filters
-    PRIVATE ImageLite_core
+    PUBLIC ImageLite_core
 )

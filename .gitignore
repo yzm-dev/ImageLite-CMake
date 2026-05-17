@@ -6,3 +6,9 @@
 .DocumentRevisions-V100
 .fseventsd
 .Spotlight-V100
+
+.idea
+cmake-build-debug
+cmake-build-release
+
+build

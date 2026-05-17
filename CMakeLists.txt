@@ -96,6 +96,7 @@ set_target_properties(ImageLite PROPERTIES
 # 包括用脚本生成的 formats.h 头文件
 target_include_directories(ImageLite PRIVATE
    ${CMAKE_BINARY_DIR}/include
+   ${PROJECT_SOURCE_DIR}/libs/core/include
 )
 
 # 链接 core 和 filter 库

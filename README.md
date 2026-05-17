@@ -94,7 +94,7 @@ cmake -B build -DIMAGELITE_BUILD_TESTS=ON -DCMAKE_BUILD_TYPE=Debug
 ### 4.2 构建
 
 ```bash
-cmake --build build -j
+cmake --build build
 ```
 
 ### 4.3 运行主程序

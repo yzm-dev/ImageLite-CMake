@@ -14,7 +14,7 @@ FetchContent_MakeAvailable(stb) # 下载并添加到构建中
 
 # stb 没有自带 CMake 构建系统, 手动创建 stb_image 库并在下面链接给 ImageLite_core
 add_library(stb_image INTERFACE)
-target_include_directories(stb_image INTERFACE ${stb_SOURCE_DIR})
+target_include_directories(stb_image SYSTEM INTERFACE ${stb_SOURCE_DIR})
 
 # 创建库：STATIC(静态库）或 SHARED(动态库）
 # add_library(ImageLite_core STATIC
